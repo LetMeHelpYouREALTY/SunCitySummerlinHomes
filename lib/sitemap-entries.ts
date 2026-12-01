@@ -117,27 +117,24 @@ export function getSitemapRoutesBySection(section: SitemapSection): RouteSpec[] 
 
 export type SitemapEntry = {
   url: string;
-  lastModified: Date;
+  /** Content-change date, when one is stored. Never the build time. */
+  lastModified?: Date;
   changeFrequency: ChangeFrequency;
   priority: number;
 };
 
 /** Absolute URLs aligned with SITE_ORIGIN (same host as GSC property). */
 export function getMetadataSitemap(): SitemapEntry[] {
-  const lastModified = new Date();
   return getMarketingSitemapRoutes().map((r) => ({
     url: r.path === '/' ? SITE_ORIGIN : `${SITE_ORIGIN}${r.path}`,
-    lastModified,
     changeFrequency: r.changeFrequency,
     priority: r.priority,
   }));
 }
 
 export function getMetadataSitemapBySection(section: SitemapSection): SitemapEntry[] {
-  const lastModified = new Date();
   return getSitemapRoutesBySection(section).map((r) => ({
     url: r.path === '/' ? SITE_ORIGIN : `${SITE_ORIGIN}${r.path}`,
-    lastModified,
     changeFrequency: r.changeFrequency,
     priority: r.priority,
   }));

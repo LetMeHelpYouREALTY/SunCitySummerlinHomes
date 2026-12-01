@@ -13,11 +13,10 @@ function escapeXml(value: string): string {
 export function buildSitemapXml(entries: SitemapEntry[]): string {
   const body = entries
     .map((entry) => {
-      const lastMod = entry.lastModified.toISOString();
       return [
         '<url>',
         `<loc>${escapeXml(entry.url)}</loc>`,
-        `<lastmod>${lastMod}</lastmod>`,
+        entry.lastModified ? `<lastmod>${entry.lastModified.toISOString()}</lastmod>` : '',
         `<changefreq>${entry.changeFrequency}</changefreq>`,
         `<priority>${entry.priority.toFixed(1)}</priority>`,
         '</url>',
@@ -34,14 +33,12 @@ export function buildSitemapXml(entries: SitemapEntry[]): string {
 }
 
 export function buildSitemapIndexXml(sections: SitemapSection[]): string {
-  const today = new Date().toISOString();
   const body = sections
     .map((section) => {
       const url = `${SITE_ORIGIN}/sitemap-${section}.xml`;
       return [
         '<sitemap>',
         `<loc>${escapeXml(url)}</loc>`,
-        `<lastmod>${today}</lastmod>`,
         '</sitemap>',
       ].join('');
     })
