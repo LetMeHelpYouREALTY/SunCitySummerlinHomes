@@ -374,9 +374,6 @@ export default function SitewidePageFrame({ children }: { children: ReactNode })
           </div>
           <div className="sitewide-quick-contact">
             <a href={phone.telHref}>Call {phone.display}</a>
-            <a href={gbpLinks.directions} target="_blank" rel="noopener noreferrer">
-              Get Directions
-            </a>
             <a href={gbpLinks.profile} target="_blank" rel="noopener noreferrer">
               Read Google Reviews
             </a>

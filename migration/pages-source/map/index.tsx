@@ -232,43 +232,6 @@ export default function SunCityMap() {
                 });
               });
               
-              // Add Dr. Jan Duffy's office location
-              const officeMarker = new google.maps.Marker({
-                position: { lat: 36.2060, lng: -115.2960 },
-                map: map,
-                title: "Dr. Jan Duffy, REALTOR - Sun City Summerlin Office",
-                icon: {
-                  url: "/office-marker.png", // Default icon until custom one is created
-                  scaledSize: new google.maps.Size(40, 40)
-                }
-              });
-              
-              officeMarker.category = "office";
-              markers.push(officeMarker);
-              
-              // Add info window for office
-              const officeInfo = new google.maps.InfoWindow({
-                content: \`
-                  <div class="office-info">
-                    <h3>Dr. Jan Duffy, REALTOR®</h3>
-                    <p>Sun City Summerlin 55+ Community Specialist</p>
-                    <p>9406 Del Webb Boulevard<br>Las Vegas, NV 89134</p>
-                    <p>Phone: <a href="tel:+17025001955">(702) 500-1955</a></p>
-                    <div class="office-hours">
-                      <strong>Office Hours:</strong>
-                      <p>Monday-Friday: 9am-5pm<br>
-                      Saturday: 10am-3pm<br>
-                      Sunday: By appointment</p>
-                    </div>
-                    <a href="https://g.page/suncitysummerlinhomes" class="directions-button">Get Directions</a>
-                  </div>
-                \`,
-                maxWidth: 250
-              });
-              
-              officeMarker.addListener("click", () => {
-                officeInfo.open(map, officeMarker);
-              });
               
               // Implement the filter function
               window.filterMapMarkers = function(category) {

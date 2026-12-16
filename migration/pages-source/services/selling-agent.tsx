@@ -153,10 +153,8 @@ export default function SellingAgentPage() {
               telephone: "(702) 500-1955",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "9406 Del Webb Boulevard",
                 addressLocality: "Las Vegas",
-                addressRegion: "NV",
-                postalCode: "89134"
+                addressRegion: "NV"
               }
             },
             areaServed: {

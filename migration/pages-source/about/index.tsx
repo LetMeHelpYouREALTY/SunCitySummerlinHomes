@@ -6,7 +6,6 @@ import styles from '@/styles/Home.module.css';
 import gb from '@/styles/GbpPages.module.css';
 import {
   NEVADA_REALTOR_LICENSE,
-  address,
   brokerage,
   email,
   footerLicenseDisclaimer,
@@ -57,16 +56,11 @@ export default function AboutPage() {
               <a href={email.mailtoHref}>{email.display}</a>
             </p>
             <p>
-              <strong>Office:</strong> {address.singleLine}
+              <strong>Brokerage:</strong> Berkshire Hathaway HomeServices Nevada Properties, Nevada License S.0197614.LLC
             </p>
             <p>
               <a href={gbpLinks.profile} target="_blank" rel="noopener noreferrer">
                 View Google Business Profile
-              </a>
-            </p>
-            <p>
-              <a href={gbpLinks.directions} target="_blank" rel="noopener noreferrer">
-                Open directions in Google Maps
               </a>
             </p>
           </div>

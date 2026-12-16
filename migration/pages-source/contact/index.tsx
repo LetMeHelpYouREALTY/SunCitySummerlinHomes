@@ -6,7 +6,7 @@ import styles from '@/styles/Home.module.css';
 import { useEffect, useState } from 'react';
 import CalendlyInline from '@/components/CalendlyInline';
 import ScheduleButton from '@/components/ScheduleButton';
-import { address, email, gbpLinks, phone } from '@/lib/site-contact';
+import { email, gbpLinks, phone } from '@/lib/site-contact';
 import RealScoutHomeSearchLink from '@/components/RealScoutHomeSearchLink';
 
 export default function Contact() {
@@ -83,8 +83,8 @@ export default function Contact() {
 
           <div className={styles.contactInfo}>
             <div className={styles.infoItem}>
-              <h3>Address</h3>
-              <p>{address.singleLine}</p>
+              <h3>Brokerage</h3>
+              <p>Berkshire Hathaway HomeServices Nevada Properties, Nevada License S.0197614.LLC</p>
             </div>
             <div className={styles.infoItem}>
               <h3>Phone</h3>

@@ -4,7 +4,7 @@ import ScheduleButton from '@/components/ScheduleButton';
 import styles from '@/styles/Home.module.css';
 import gb from '@/styles/GbpPages.module.css';
 import { agentFaqItems } from '@/lib/site-faq';
-import { address, footerLicenseDisclaimer, phone } from '@/lib/site-contact';
+import { footerLicenseDisclaimer, phone } from '@/lib/site-contact';
 
 const faqItems = agentFaqItems;
 
@@ -35,7 +35,7 @@ export default function FaqPage() {
               <a href={phone.telHref}>{phone.display}</a>
             </p>
             <p>
-              <strong>Office:</strong> {address.singleLine}
+              <strong>Brokerage:</strong> Berkshire Hathaway HomeServices Nevada Properties, Nevada License S.0197614.LLC
             </p>
           </div>
 

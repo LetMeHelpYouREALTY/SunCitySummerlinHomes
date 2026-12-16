@@ -5,7 +5,6 @@ import {
   address,
   businessName,
   email,
-  geo,
   jsonLdIds,
   NEVADA_REALTOR_LICENSE,
   openingHoursSpecification,
@@ -26,16 +25,9 @@ const RealEstateAgentSchema: React.FC = () => {
     description: "Specialized real estate services for the Sun City Summerlin 55+ community in Las Vegas, NV. Expert in senior home buying and selling with focus on accessibility, lifestyle, and community needs.",
     address: {
       "@type": "PostalAddress",
-      streetAddress: address.streetAddress,
       addressLocality: address.addressLocality,
       addressRegion: address.addressRegion,
-      postalCode: address.postalCode,
       addressCountry: address.addressCountry
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: geo.latitude,
-      longitude: geo.longitude
     },
     openingHoursSpecification,
     sameAs: [...sameAsUrls],

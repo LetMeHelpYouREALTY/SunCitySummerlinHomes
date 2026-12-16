@@ -3,7 +3,7 @@ import Header from '@/components/Header';
 import ScheduleButton from '@/components/ScheduleButton';
 import styles from '@/styles/Home.module.css';
 import gb from '@/styles/GbpPages.module.css';
-import { address, footerLicenseDisclaimer, gbpLinks, phone, serviceAreaLinks } from '@/lib/site-contact';
+import { footerLicenseDisclaimer, phone, serviceAreaLinks } from '@/lib/site-contact';
 
 export default function ServiceAreaPage() {
   return (
@@ -45,12 +45,7 @@ export default function ServiceAreaPage() {
               <a href={phone.telHref}>{phone.display}</a>
             </p>
             <p>
-              <strong>Office:</strong> {address.singleLine}
-            </p>
-            <p>
-              <a href={gbpLinks.directions} target="_blank" rel="noopener noreferrer">
-                Open directions in Google Maps
-              </a>
+              <strong>Brokerage:</strong> Berkshire Hathaway HomeServices Nevada Properties, Nevada License S.0197614.LLC
             </p>
           </div>
 

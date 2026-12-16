@@ -34,8 +34,8 @@ export const agentFaqItems = [
     a: 'Yes. Many clients relocate to Las Vegas for retirement. Dr. Jan Duffy can help you plan tours, timing, and next steps.',
   },
   {
-    q: 'Where is the office located?',
-    a: `The office address is ${address.singleLine}. Use the contact page for a map and directions.`,
+    q: 'Where is Dr. Jan Duffy based?',
+    a: `Dr. Jan Duffy works in ${address.singleLine} with Berkshire Hathaway HomeServices Nevada Properties (Nevada License S.0197614.LLC). Use the contact page to call or send a message.`,
   },
   {
     q: 'How can I verify licensing?',

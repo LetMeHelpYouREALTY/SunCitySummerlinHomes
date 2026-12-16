@@ -35,18 +35,16 @@ export const email = {
   mailtoHref: 'mailto:DrDuffy@bhhsnv.com',
 } as const;
 
+/**
+ * City only. Dr. Jan's rule (Dec 16, 2026): no two sites show the same office
+ * address; the site on that address's Google Business Profile keeps it.
+ * 9406 Del Webb Blvd belongs to suncityvegas.com.
+ */
 export const address = {
-  streetAddress: '9406 Del Webb Boulevard',
   addressLocality: 'Las Vegas',
   addressRegion: 'NV',
-  postalCode: '89134',
   addressCountry: 'US',
-  singleLine: '9406 Del Webb Boulevard, Las Vegas, NV 89134',
-} as const;
-
-export const geo = {
-  latitude: 36.206,
-  longitude: -115.296,
+  singleLine: 'Las Vegas, NV',
 } as const;
 
 /** Match JSON-LD across LocalBusiness + RealEstateAgent */
@@ -90,10 +88,6 @@ export const serviceAreaLinks = [
 export const gbpLinks = {
   /** Short Google Business Profile link (from GBP Share) */
   profile: 'https://g.co/kgs/uwtzcWj',
-  mapsEmbedSrc:
-    'https://maps.google.com/maps?q=9406+Del+Webb+Boulevard,+Las+Vegas,+NV+89134&output=embed',
-  directions:
-    'https://www.google.com/maps/dir/?api=1&destination=9406+Del+Webb+Boulevard,+Las+Vegas,+NV+89134',
 } as const;
 
 /** Profiles linked from primary pages — keep aligned with visible footer */
@@ -142,16 +136,9 @@ export function getLocalBusinessJsonLd() {
     priceRange: '$$$',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: address.streetAddress,
       addressLocality: address.addressLocality,
       addressRegion: address.addressRegion,
-      postalCode: address.postalCode,
       addressCountry: address.addressCountry,
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: geo.latitude,
-      longitude: geo.longitude,
     },
     openingHoursSpecification,
   };
