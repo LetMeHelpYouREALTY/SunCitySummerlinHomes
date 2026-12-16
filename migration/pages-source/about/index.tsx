@@ -13,6 +13,7 @@ import {
   officeHoursLines,
   phone,
 } from '@/lib/site-contact';
+import { CALENDLY_EVENT_URL } from '@/lib/calendly-config';
 
 export default function AboutPage() {
   return (
@@ -57,6 +58,11 @@ export default function AboutPage() {
             </p>
             <p>
               <strong>Brokerage:</strong> Berkshire Hathaway HomeServices Nevada Properties, Nevada License S.0197614.LLC
+            </p>
+            <p>
+              <a href={CALENDLY_EVENT_URL} target="_blank" rel="noopener noreferrer">
+                Book a private 15-minute call
+              </a>
             </p>
             <p>
               <a href={gbpLinks.profile} target="_blank" rel="noopener noreferrer">

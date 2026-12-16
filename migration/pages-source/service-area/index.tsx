@@ -4,6 +4,7 @@ import ScheduleButton from '@/components/ScheduleButton';
 import styles from '@/styles/Home.module.css';
 import gb from '@/styles/GbpPages.module.css';
 import { footerLicenseDisclaimer, phone, serviceAreaLinks } from '@/lib/site-contact';
+import { CALENDLY_EVENT_URL } from '@/lib/calendly-config';
 
 export default function ServiceAreaPage() {
   return (
@@ -46,6 +47,11 @@ export default function ServiceAreaPage() {
             </p>
             <p>
               <strong>Brokerage:</strong> Berkshire Hathaway HomeServices Nevada Properties, Nevada License S.0197614.LLC
+            </p>
+            <p>
+              <a href={CALENDLY_EVENT_URL} target="_blank" rel="noopener noreferrer">
+                Book a private 15-minute call
+              </a>
             </p>
           </div>
 

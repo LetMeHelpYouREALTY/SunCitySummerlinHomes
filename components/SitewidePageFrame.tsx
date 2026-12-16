@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import type { ReactNode } from 'react';
 import ScheduleButton from '@/components/ScheduleButton';
 import { gbpLinks, phone } from '@/lib/site-contact';
+import { CALENDLY_EVENT_URL } from '@/lib/calendly-config';
 
 type RouteContent = {
   eyebrow: string;
@@ -374,6 +375,9 @@ export default function SitewidePageFrame({ children }: { children: ReactNode })
           </div>
           <div className="sitewide-quick-contact">
             <a href={phone.telHref}>Call {phone.display}</a>
+            <a href={CALENDLY_EVENT_URL} target="_blank" rel="noopener noreferrer">
+              Book a call
+            </a>
             <a href={gbpLinks.profile} target="_blank" rel="noopener noreferrer">
               Read Google Reviews
             </a>
