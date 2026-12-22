@@ -54,6 +54,7 @@ export default function FaqPage() {
         <div className={styles.footerBranding}>
           <img src="/bhhs-quality-seal-black.png" alt="BHHS Logo" className={styles.footerLogo} />
           <p>&copy; {new Date().getFullYear()} Berkshire Hathaway HomeServices. All rights reserved.</p>
+          <p>Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC</p>
           <p>{footerLicenseDisclaimer}</p>
         </div>
         <div className={styles.footerLinks}>

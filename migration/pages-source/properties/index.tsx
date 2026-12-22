@@ -139,6 +139,7 @@ export default function Properties() {
         </div>
         <div className={styles.footerBottom}>
           <p>&copy; {new Date().getFullYear()} All rights reserved. Berkshire Hathaway HomeServices Nevada Properties.</p>
+          <p>Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC</p>
         </div>
       </footer>
     </div>

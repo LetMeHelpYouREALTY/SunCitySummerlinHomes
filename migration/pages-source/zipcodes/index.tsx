@@ -129,6 +129,7 @@ export default function Zipcodes() {
 
       <footer className={styles.footer}>
         <p>&copy; {new Date().getFullYear()} Dr. Jan Duffy, REALTOR®. All rights reserved.</p>
+        <p>Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC</p>
         <p>Berkshire Hathaway HomeServices Nevada Properties | (702) 500-1955 | DrDuffy@bhhsnv.com</p>
       </footer>
     </div>

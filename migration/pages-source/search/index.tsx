@@ -117,6 +117,7 @@ export default function PropertySearch() {
         <div className={styles.footerBranding}>
           <img src="/bhhs-quality-seal-black.png" alt="BHHS Logo" className={styles.footerLogo} />
           <p>&copy; {new Date().getFullYear()} Berkshire Hathaway HomeServices. All rights reserved.</p>
+          <p>Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC</p>
           <p>Sun City Summerlin REALTOR® Dr. Jan Duffy - Serving Las Vegas since 2013</p>
           <p>Dr Jan Duffy REALTOR® | CA to LV Relocation Expert @DrJanDuffy</p>
           <p>

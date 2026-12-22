@@ -106,6 +106,7 @@ export default function Amenities() {
         <div className={styles.footerBranding}>
           <img src="/bhhs-quality-seal-black.png" alt="Berkshire Hathaway HomeServices" className={styles.footerLogo} />
           <p>&copy; {new Date().getFullYear()} Berkshire Hathaway HomeServices. All rights reserved.</p>
+          <p>Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC</p>
           <p>Dr Jan Duffy REALTOR® | CA to LV Relocation Expert @DrJanDuffy</p>
           <p>Dr. Jan Duffy is a Nevada REALTOR® Making Dreams Come True in Las Vegas, Summerlin, Henderson, North Las Vegas, and Spring Valley Nevada. S.0197614.LL</p>
           <p>

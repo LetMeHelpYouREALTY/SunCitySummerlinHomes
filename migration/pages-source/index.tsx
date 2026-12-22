@@ -108,7 +108,7 @@ export default function Home() {
         <div className={styles.footerBottom}>
           <p>© {new Date().getFullYear()} Dr. Jan Duffy. All rights reserved.</p>
           <p>
-            BHHS Nevada Properties | Nevada REALTOR® license {NEVADA_REALTOR_LICENSE}
+            Berkshire Hathaway HomeServices Nevada Properties · License {NEVADA_REALTOR_LICENSE}
           </p>
         </div>
       </footer>

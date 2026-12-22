@@ -98,6 +98,7 @@ export default function Neighborhoods() {
         <div className={styles.footerBranding}>
           <img src="/bhhs-quality-seal-black.png" alt="BHHS Logo" className={styles.footerLogo} />
           <p>&copy; {new Date().getFullYear()} Berkshire Hathaway HomeServices. All rights reserved.</p>
+          <p>Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC</p>
           <p>Dr Jan Duffy REALTOR® | 55+ Community Expert @DrJanDuffy</p>
           <p>Dr. Jan Duffy is a Nevada REALTOR® specializing in 55+ communities in Las Vegas, North Las Vegas, and Henderson. S.0197614.LL</p>
         </div>

@@ -164,6 +164,7 @@ export default function ZipcodePage({ zipcodeData, nearbyZipcodes }: ZipcodePage
       <footer className={styles.footer}>
         <div className={styles.footerBranding}>
           <p>&copy; {new Date().getFullYear()} All rights reserved.</p>
+          <p>Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC</p>
           <p>Sun City Summerlin REALTOR® Dr. Jan Duffy - Serving Las Vegas since 2013</p>
           <p>Dr Jan Duffy REALTOR® | CA to LV Relocation Expert @DrJanDuffy</p>
         </div>
