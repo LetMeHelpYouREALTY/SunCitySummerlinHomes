@@ -57,10 +57,10 @@ const allZipcodeData: ZipcodeData[] = [
       'Over 80 social clubs and activities',
     ],
     schools: [
-      { name: 'Lummis Elementary School', type: 'Public K-5', rating: '8/10' },
-      { name: 'Becker Middle School', type: 'Public 6-8', rating: '7/10' },
-      { name: 'Palo Verde High School', type: 'Public 9-12', rating: '8/10' },
-      { name: 'Faith Lutheran Academy', type: 'Private K-12', rating: '9/10' },
+      { name: 'Lummis Elementary School', type: 'Public K-5 (check zoning with CCSD)' },
+      { name: 'Becker Middle School', type: 'Public 6-8 (check zoning with CCSD)' },
+      { name: 'Palo Verde High School', type: 'Public 9-12 (check zoning with CCSD)' },
+      { name: 'Faith Lutheran Academy', type: 'Private K-12' },
     ],
   },
   {

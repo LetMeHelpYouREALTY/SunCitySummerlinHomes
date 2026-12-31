@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const neighborhoods = [
   {
     title: 'Sun City Summerlin Core',
-    text: 'Established 55+ living with strong amenity access, social activity density, and highly recognizable community identity.',
+    text: 'Age-qualified 55+ living, built from 1989 onward, with strong amenity access, social activity density, and highly recognizable community identity.',
   },
   {
     title: 'Summerlin West Edge',
@@ -31,7 +31,7 @@ const neighborhoods = [
   },
   {
     title: 'Henderson Prestige Pockets',
-    text: 'Alternative high-quality options for buyers comparing school, commute, and value profiles across the valley.',
+    text: 'Alternative options for buyers comparing commute times, home values, and nearby school names (check zoning with CCSD) across the valley.',
   },
   {
     title: 'Guard-Gated Lifestyle Nodes',

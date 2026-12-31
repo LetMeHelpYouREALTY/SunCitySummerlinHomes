@@ -63,7 +63,7 @@ export default function Community() {
             <div className={styles.communityHighlights}>
               <div className={styles.statsCard}>
                 <h3>1989</h3>
-                <p>Community established</p>
+                <p>First homes built</p>
               </div>
               <div className={styles.statsCard}>
                 <h3>7,781</h3>
