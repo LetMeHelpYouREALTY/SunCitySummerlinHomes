@@ -12,24 +12,6 @@ export const metadata: Metadata = {
   alternates: { canonical: '/media-highlights' },
 };
 
-const highlights = [
-  {
-    quote:
-      'Demonstrates consistent local expertise with client-first strategy and strong luxury market execution.',
-    source: 'Regional Market Feature',
-  },
-  {
-    quote:
-      'Trusted advisor known for clear communication, discreet representation, and results-driven planning.',
-    source: 'Real Estate Industry Coverage',
-  },
-  {
-    quote:
-      'Combines hyperlocal neighborhood knowledge with practical decision frameworks for buyers and sellers.',
-    source: 'Luxury Segment Commentary',
-  },
-];
-
 export default function MediaHighlightsPage() {
   return (
     <>
@@ -46,13 +28,10 @@ export default function MediaHighlightsPage() {
           </p>
         </section>
 
-        <section className={styles.grid}>
-          {highlights.map((item) => (
-            <article key={item.source} className={styles.quote}>
-              <p>&ldquo;{item.quote}&rdquo;</p>
-              <cite>{item.source}</cite>
-            </article>
-          ))}
+        <section>
+          <p>
+            <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer">Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)</a>
+          </p>
         </section>
 
         <section className={styles.cta}>

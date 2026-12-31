@@ -112,16 +112,9 @@ export default function SellingAgentPage() {
 
           <section className={styles.testimonialsSection}>
             <h2>What My Clients Say</h2>
-            <div className={styles.testimonialCards}>
-              <div className={styles.testimonialCard}>
-                <p>"Dr. Jan sold our home in just 8 days for above asking price. Her marketing strategy and negotiation skills are exceptional."</p>
-                <h4>- Richard & Ellen T.</h4>
-              </div>
-              <div className={styles.testimonialCard}>
-                <p>"We interviewed several agents but Dr. Jan's knowledge of Sun City Summerlin was unmatched. She knew exactly how to market our golf course property."</p>
-                <h4>- David & Carol M.</h4>
-              </div>
-            </div>
+            <p>
+              <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer">Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)</a>
+            </p>
           </section>
 
           <FeaturedPropertiesListings

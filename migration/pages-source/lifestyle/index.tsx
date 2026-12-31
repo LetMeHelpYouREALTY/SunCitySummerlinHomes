@@ -55,37 +55,6 @@ export default function Lifestyle() {
             </div>
           </div>
           
-          <div className={styles.lifestyleStories}>
-            <h2>Resident Stories</h2>
-            
-            <div className={styles.storyCard}>
-              <h3>The Johnsons</h3>
-              <p>
-                &ldquo;After 30 years in Chicago, we were ready for sunshine and an active community. We&apos;ve taken up
-                golf, joined three clubs, and made more friends in six months than we had in the last decade. The
-                lifestyle here keeps us young!&rdquo;
-              </p>
-            </div>
-            
-            <div className={styles.storyCard}>
-              <h3>Robert & Mary</h3>
-              <p>
-                &ldquo;We love the convenience of using our golf cart to get around. Between golf outings, club meetings,
-                and community events, there&apos;s not a day that goes by when we aren&apos;t busy with something
-                enjoyable.&rdquo;
-              </p>
-            </div>
-            
-            <div className={styles.storyCard}>
-              <h3>The Wilson Family</h3>
-              <p>
-                &ldquo;The recreation centers are the heart of daily life here. Between pickleball tournaments, swimming,
-                and fitness classes, we&apos;ve never been more active. Plus, we&apos;re just a short drive from the
-                Strip when we want some excitement!&rdquo;
-              </p>
-            </div>
-          </div>
-          
           <div className={styles.lifestyleCalendar}>
             <h2>Community Calendar Highlights</h2>
             <div className={styles.calendarItems}>

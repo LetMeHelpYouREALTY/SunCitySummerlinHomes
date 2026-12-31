@@ -89,16 +89,9 @@ export default function LuxuryHomesPage() {
 
           <section className={styles.testimonialsSection}>
             <h2>What Luxury Clients Say</h2>
-            <div className={styles.testimonialCards}>
-              <div className={styles.testimonialCard}>
-                <p>"Dr. Jan's knowledge of Sun City Summerlin's luxury market is unmatched. She sold our golf course home quickly and for an excellent price."</p>
-                <h4>- William & Elizabeth S.</h4>
-              </div>
-              <div className={styles.testimonialCard}>
-                <p>"When purchasing our custom home in Sun City Summerlin, Dr. Jan's attention to detail and expertise in premium properties was invaluable."</p>
-                <h4>- Richard & Margaret T.</h4>
-              </div>
-            </div>
+            <p>
+              <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer">Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)</a>
+            </p>
           </section>
 
           <section className={styles.ctaSection}>

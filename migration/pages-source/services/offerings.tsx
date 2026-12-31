@@ -35,7 +35,7 @@ export default function ServiceOfferings() {
                     <h3 itemProp="itemOffered" itemScope itemType="http://schema.org/Service">
                       <span itemProp="name">Sun City Summerlin Buyer Representation</span>
                     </h3>
-                    <p itemProp="description">Expert buyer representation for 55+ homebuyers in Sun City Summerlin. Our senior-focused services save you an average of 3.2% while finding accessible, low-maintenance properties. Includes golf community expert guidance, HOA evaluation, and Sun City-specific neighborhood tours.</p>
+                    <p itemProp="description">Expert buyer representation for 55+ homebuyers in Sun City Summerlin. Our senior-focused services help you find accessible, low-maintenance properties. Includes golf community expert guidance, HOA evaluation, and Sun City-specific neighborhood tours.</p>
                     <Link href="/services/buying-agent" className={styles.ctaButton}>Learn More</Link>
                   </div>
                 </div>

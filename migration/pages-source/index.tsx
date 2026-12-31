@@ -227,21 +227,9 @@ const TestimonialSection = () => {
   return (
     <section className={styles.testimonialsSection}>
       <h2 className={styles.sectionTitle}>What My Clients Say</h2>
-      <div className={styles.testimonials}>
-        <div className={styles.testimonial}>
-          <p>"Dr. Jan made our transition to Sun City Summerlin so smooth. Her knowledge of the community is impressive!"</p>
-          <p className={styles.testimonialAuthor}>- John & Mary S.</p>
-        </div>
-        <div className={styles.testimonial}>
-          <p>"As a senior buyer, I appreciated Dr. Jan's patience and expertise in finding a home that met all my accessibility needs."</p>
-          <p className={styles.testimonialAuthor}>- Robert T.</p>
-        </div>
-      </div>
-      <div className={styles.viewAllContainer}>
-        <Link href="/testimonials" className={styles.viewAllButton}>
-          Read More Testimonials
-        </Link>
-      </div>
+      <p className={styles.viewAllContainer}>
+        <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer">Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)</a>
+      </p>
     </section>
   );
 };

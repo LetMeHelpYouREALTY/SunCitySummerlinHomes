@@ -82,16 +82,9 @@ export default function BuyingAgentPage() {
 
           <section className={styles.testimonialsSection}>
             <h2>What My Clients Say</h2>
-            <div className={styles.testimonialCards}>
-              <div className={styles.testimonialCard}>
-                <p>"Dr. Jan's knowledge of Sun City Summerlin was invaluable in our home search. She knew exactly which neighborhoods would suit our lifestyle."</p>
-                <h4>- Michael & Barbara R.</h4>
-              </div>
-              <div className={styles.testimonialCard}>
-                <p>"As California transplants, we needed someone who understood what we were looking for. Dr. Jan found us the perfect home with golf course views."</p>
-                <h4>- Thomas & Susan L.</h4>
-              </div>
-            </div>
+            <p>
+              <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer">Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)</a>
+            </p>
           </section>
 
           <FeaturedPropertiesListings
